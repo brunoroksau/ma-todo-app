@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ma To-Do Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <button id="themeToggle">🌙 Mode Sombre</button>
+        <h1>Ma To-Do Pro</h1>
+    </header>
+
+    <main>
+        <p>Progression :</p>
+        <div class="progress-container">
+            <div id="barre" class="progress-bar"></div>
+        </div>
+        <p id="stats">0% complété</p>
+
+        <input type="text" id="nomUtilisateur" placeholder="Ajouter une tâche...">
+        <button id="monBouton">Ajouter</button>
+        
+        <ul id="maListe"></ul>
+        
+        <button id="nettoyer" style="background-color: #e74c3c; margin-top: 10px; font-size: 13px;">Nettoyer les tâches terminées</button>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
